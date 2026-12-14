@@ -1,0 +1,36 @@
+# Secretos y claves de API (NUNCA subir .env; sí se mantiene .env.example)
+.env
+.env.local
+.env.*.local
+
+# Entorno virtual de Python
+.venv/
+venv/
+env/
+
+# Caché y archivos compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Caché local y datos descargados
+.cache/
+data/*
+!data/.gitkeep
+!data/*example*.json
+!data/*manual*.json
+
+# Informes generados (HTML, Excel y JSON de cada jornada)
+output/*
+!output/.gitkeep
+
+# Herramientas locales, editores y sistema operativo (Windows / VS Code)
+.github/modernize/
+.vscode/
+.idea/
+*.log
+Thumbs.db
+desktop.ini
+.DS_Store
